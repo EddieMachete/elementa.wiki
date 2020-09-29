@@ -1,3 +1,3 @@
 * [Home](Home)
-* [UI](UI)
+* [UI Elements](UI Elements)
    * [elementa-text-input](elementa-text-input)
