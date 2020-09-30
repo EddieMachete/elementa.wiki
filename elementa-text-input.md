@@ -19,7 +19,7 @@ The answer to the design problem is a component that incorporates the native `<i
 
 ### Elements
 
-
+[[images/elementa-text-input-design.png]]
 
 1. Error message label;
 2. Error icon;
