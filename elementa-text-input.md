@@ -15,11 +15,11 @@ Text capture is one of the main activities done in elementa.  We need to provide
 
 The answer to the design problem is a component that incorporates the native `<input type="text" />`.  It provides a question label, two helper tags, an error message label, with icon for situations where color does not provide proper context, and a button to trigger a "more options" or annotation functionality.
 
-
+[[images/elementa-text-input-design.png]]
 
 ### Elements
 
-[[images/elementa-text-input-design.png]]
+[[images/elementa-text-input-elements.png]]
 
 1. Error message label;
 2. Error icon;
@@ -48,7 +48,7 @@ The answer to the design problem is a component that incorporates the native `<i
    question="Question 1">
 </elementa-text-input>
 ```
-
+[[images/elementa-text-input-example-1.png]]
 
 </div>
 
@@ -58,7 +58,7 @@ The answer to the design problem is a component that incorporates the native `<i
 <elementa-text-input value="Text value"></elementa-text-input>
 ```
 
-
+[[images/elementa-text-input-example-2.png]]
 
 </div>
 
