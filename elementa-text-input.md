@@ -48,7 +48,7 @@ The answer to the design problem is a component that incorporates the native `<i
    question="Question 1">
 </elementa-text-input>
 ```
-[[images/elementa-text-input-example-1.png]]
+[[images/elementa-text-input-design.png]]
 
 </div>
 
