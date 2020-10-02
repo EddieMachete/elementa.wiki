@@ -62,7 +62,7 @@ The importance of good data capture has been explained in the wiki entry pertine
 | more-options-value | string  | Text to be displayed inside the extra option - extra note field.  Even when specifying a `more-options-value`, the field won't be visible if the `more-options-label` attribute is not specified. |
 | placeholder        | string  | Text to be displayed as placeholder inside the `<input type="text" />` element. |
 | question           | string  | Text to be displayed inside the question label.  The presence of this attribute makes the question label visible. |
-| value              | string  | Value for the `<textarea></textarea>` element. |
+| value              | string  | Value for the `<textarea>` element. |
 
 ### Events
 | Event name                        | Values |
