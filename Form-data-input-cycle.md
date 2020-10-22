@@ -43,7 +43,7 @@ The `UpdateFormFieldUseCase` deals with the logic needed to update one or more f
 4. The interfaces use the information added to the data store and update the interfaces to allow the respondent to enter data;
 5. The respondent enters data into a field;
 
-   
+   [[images/form-data-input-cycle-1.png]]
 
 6. The field broadcasts a _change_ event which is captured by the system;
 7. The system creates a dictionary where it stores a clone of the form field value associated to the change and applies the input change to it;
